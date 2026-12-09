@@ -2268,3 +2268,9 @@ pages:
   primary_keyword: claude code vs cursor enterprise developers
   meta_description: Compare Claude Code and Cursor side-by-side to find the best AI
     coding assistant for enterprise security, developer workflow, and code review.
+- title: Best AI Release Note Generation Tools for Developers in 2026
+  slug: best-ai-release-note-generation-tools-developers-2026
+  page_type: best
+  primary_keyword: best ai release note generation tools
+  meta_description: Compare the best AI tools in 2026 that automatically write release
+    notes, summarize git commits, and streamline your software release pipeline.
