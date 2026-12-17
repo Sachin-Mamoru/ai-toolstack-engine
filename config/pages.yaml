@@ -2341,3 +2341,15 @@ pages:
   primary_keyword: claude ship vs github copilot code review
   meta_description: Compare Anthropic's Claude Ship and GitHub Copilot for pull request
     reviews, automated fixes, and team developer workflows in 2026.
+- title: Best AI Code Security Scanners for LLM-Generated Vulnerabilities 2026
+  slug: best-ai-code-security-scanners-llm-generated-vulnerabilities-2026
+  page_type: best
+  primary_keyword: best ai code security scanners
+  meta_description: Compare the top AI code security scanners and SAST tools to detect
+    vulnerabilities in LLM-generated code and secure your software supply chain.
+- title: 'Claude Ship vs GitHub Copilot Code Review: Features and Pricing 2026'
+  slug: claude-ship-vs-github-copilot-code-review-features-and-pricing-2026
+  page_type: vs
+  primary_keyword: claude ship vs github copilot code review
+  meta_description: Compare Anthropic's Claude Ship code review agent bundle against
+    GitHub Copilot's review capabilities for development teams.
